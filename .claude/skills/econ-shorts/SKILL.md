@@ -135,5 +135,5 @@ python3 shorts/tools/make.py …같은 인자… --fps 60 --mb 4                
 ## 4. 저장
 - `shorts/topics.md` 상태를 `완료 (NNN, YYYY-MM-DD)` 로 바꾼다.
 - 커밋: `episode.js`, `upload.txt`(자동 생성: 제목·설명·논문 출처·태그), `videos/NNN_slug.mp4`, `topics.md` 를 한 커밋으로. `git push origin main`.
-- 공개 저장소 게시: 푸시 뒤 `bash shorts/tools/publish_econ_shorts.sh` 를 실행해 별도 공개 저장소 `tskang89/econ-shorts`(영상 `videos/`, 설명문 `descriptions/`, 목록 `README.md`)에도 올린다. 세션에 그 저장소가 없으면 `add_repo`(push)로 붙인 뒤 실행한다. 사용자에게는 `https://github.com/tskang89/econ-shorts/blob/main/videos/NNN_slug.mp4` 링크를 준다.
+- 공개 저장소 게시: 푸시 뒤 `bash shorts/tools/publish_econ_shorts.sh` 를 실행해 별도 공개 저장소 `tskang89/econ-shorts`(웹사이트 `index.html` + 썸네일 `posters/`, 영상 `videos/`, 설명문 `descriptions/`, 목록 `README.md`; 사이트 https://tskang89.github.io/econ-shorts/)에도 올린다. 세션에 그 저장소가 없으면 `add_repo`(push)로 붙인 뒤 실행한다. 사용자에게는 `https://tskang89.github.io/econ-shorts/#NNN_slug` 링크를 준다.
 - 사용자에게 MP4 를 SendUserFile 로 보낸다(예약 실행이면 status=proactive). 업로드 문구(upload.txt)도 함께 알려 준다.
